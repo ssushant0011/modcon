@@ -16,10 +16,10 @@
     "url": "https://github.com/weblinc/modcon/issues"
   },
   "dependencies": {
-    "underscore": "~1.6.0"
+    "underscore": "~1.13.8"
   },
   "devDependencies": {
-    "grunt": "~0.4.4",
+    "grunt": "~1.6.1",
     "grunt-contrib-uglify": "~0.4.0",
     "grunt-jasmine-node": "~0.2.1"
   }
